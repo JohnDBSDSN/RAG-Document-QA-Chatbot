@@ -1,0 +1,16 @@
+# Environment variables — NEVER upload
+.env
+
+# Virtual environment — too large, not needed
+hrc_rag_env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
